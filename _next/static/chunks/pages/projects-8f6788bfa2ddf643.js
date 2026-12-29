@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[694],{6104:(_,e,n)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/projects",function(){return n(7637)}])},7637:(_,e,n)=>{"use strict";n.r(e),n.d(e,{default:()=>r});var s=n(7876),u=n(2763);function r(){return(0,s.jsx)(u.A,{page:"projects"})}}},_=>{_.O(0,[61,763,636,593,792],()=>_(_.s=6104)),_N_E=_.O()}]);

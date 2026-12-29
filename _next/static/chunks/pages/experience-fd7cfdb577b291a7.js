@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[820],{1655:(e,n,_)=>{"use strict";_.r(n),_.d(n,{default:()=>s});var u=_(7876),r=_(2763);function s(){return(0,u.jsx)(r.A,{page:"experience"})}},3916:(e,n,_)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/experience",function(){return _(1655)}])}},e=>{e.O(0,[61,763,636,593,792],()=>e(e.s=3916)),_N_E=e.O()}]);
